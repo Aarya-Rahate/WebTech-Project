@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # testUP
 
 testUP is a self-paced student assessment and topic-tracking app built with React, Firebase Authentication, and Cloud Firestore.
@@ -21,3 +22,6 @@ The client uses Firestore security rules for role and ownership checks. For prod
 - `npm run dev` — start Vite
 - `npm run lint` — run ESLint
 - `npm run build` — create a production build
+=======
+# WebTech-Project
+>>>>>>> 90a8abad59e4a1670a4f07d96d086fb6efa10b9f
